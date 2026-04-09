@@ -38,7 +38,7 @@ Example:
 
 
 
-## Machine Learning Concepts Used
+## Machine Learning Concepts Used (workflow)
 - Supervised Learning
 - Linear Regression
 - Train-Test Split
@@ -61,19 +61,19 @@ Where:
 
 
 ## Results
-- Slope (m): ~8.44  
-- Intercept (c): ~11.03  
+- Slope (m): ~8.44  (approx)
+- Intercept (c): ~11.03  (approx)
 
 
 ### Evaluation Metrics:
-- Mean Absolute Error (MAE): ~2.93  
-- Mean Squared Error (MSE): ~8.59  
+- Mean Absolute Error (MAE): ~2.93  (approx)
+- Mean Squared Error (MSE): ~8.59  (approx)
 
 The model performs well with very low prediction error.
 
 
 
 ## Visualization
-The project includes:
+The project includes plots:
 - Scatter plot of actual data
 - Regression line showing predictions
