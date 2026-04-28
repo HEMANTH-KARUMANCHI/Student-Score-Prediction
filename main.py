@@ -1,4 +1,5 @@
 import pandas as pd
+
 # Load the data
 data=pd.read_csv("venv/data/students_score.csv")
 print(data)
